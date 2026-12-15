@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="zh-Hant-TW">
 <head>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-71C7MD759Q"></script>
-  <script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-71C7MD759Q"></script>
+<script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
@@ -17,14 +18,13 @@
       }
     });
   </script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026 台股手續費折扣 (2折/28折 vs 6折) × 定期定額複利試算器</title>
-  <meta name="description" content="一秒試算台股與 ETF 買賣手續費、證交稅 (0.3%/0.1%)，對比傳統 20 元低收與 1 元低收 (2折) 一年差多少錢，並試算定期定額存股複利資產。" />
-  <meta name="keywords" content="台股手續費計算機,大戶投2折手續費,股票手續費1元低收,ETF證交稅0.1%,定期定額複利試算" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4296280593601685"
-     crossorigin="anonymous"></script>
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>2026 台股手續費折扣 (2折/28折 vs 6折) × 定期定額複利試算器</title>
+<meta content="一秒試算台股與 ETF 買賣手續費、證交稅 (0.3%/0.1%)，對比傳統 20 元低收與 1 元低收 (2折) 一年差多少錢，並試算定期定額存股複利資產。" name="description"/>
+<meta content="台股手續費計算機,大戶投2折手續費,股票手續費1元低收,ETF證交稅0.1%,定期定額複利試算" name="keywords"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4296280593601685"></script>
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
@@ -34,10 +34,10 @@
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" }
   }
   </script>
-  <script type="application/ld+json">
+<script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "台股買進1萬元手續費怎麼算？", "acceptedAnswer": {"@type": "Answer", "text": "牌告手續費為成交金額 × 0.1425%（10,000元約14元）。若券商給2折且低收1元，實收僅約2～3元；若一般券商低收20元則會被收滿20元。"}}, {"@type": "Question", "name": "2026年買債券ETF需要繳證交稅嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不需要，目前台灣債券型 ETF 免徵 0.1% 證交稅的優惠已延長至 2026 年 12 月 31 日。"}}, {"@type": "Question", "name": "小資定期定額買零股選哪種券商最省？", "acceptedAnswer": {"@type": "Answer", "text": "建議優先選擇提供每筆最低手續費 1 元且定期定額不限金額皆享 1 元優惠的數位券商，能大幅減少長期摩擦成本。"}}]}
   </script>
-  <style>
+<style>
     :root {
       --bg: #f8fafc;
       --card: #ffffff;
@@ -125,112 +125,103 @@
     .hidden { display: none; }
     footer { text-align: center; font-size: 0.8rem; color: var(--muted); margin-top: 28px; }
   </style>
-</head>
-<body>
-  <div class="container">
-    <header>
-      <div class="badge">依據 2026 台股證交稅率 (股票0.3% / ETF 0.1% / 債券ETF免稅)</div>
-      <h1>2026 台股手續費折扣 × 定期定額複利試算</h1>
-      <p>秒算買賣損益平衡點、比較「2折1元低收 vs 6折20元低收」一年省多少，以及長期存股複利</p>
-    </header>
-
-    
-        <section class="card">
-          <div class="grid-2">
-            <div><label for="tradeAmt">單筆買進金額（元，例如零股 5,000 或整張 50,000）</label><input type="number" id="tradeAmt" value="10000" min="100" step="1000" /></div>
-            <div><label for="secType">交易標的類型</label>
-              <select id="secType">
-                <option value="etf" selected>一般台股 ETF（賣出證交稅 0.1%）</option>
-                <option value="stock">一般上市櫃股票（賣出證交稅 0.3%）</option>
-                <option value="bond_etf">債券型 ETF（2026年底前免證交稅 0%）</option>
-              </select>
-            </div>
-          </div>
-          <div class="grid-2" style="margin-top:12px;">
-            <div><label for="discA">方案 A：低手續費券商（2折，最低 1 元）</label><input type="number" id="discA" value="2.0" min="0.1" max="10" step="0.1" /></div>
-            <div><label for="discB">方案 B：一般傳統券商（6折，最低 20 元）</label><input type="number" id="discB" value="6.0" min="0.1" max="10" step="0.1" /></div>
-          </div>
-          <div class="result-box">
-            <div class="result-grid">
-              <div class="metric"><div class="label">方案 A 買+賣總交易成本</div><div class="value good" id="costAEl">--</div></div>
-              <div class="metric"><div class="label">方案 B 買+賣總交易成本</div><div class="value warn" id="costBEl">--</div></div>
-              <div class="metric"><div class="label">小資單筆來回現省</div><div class="value highlight" id="saveEl">--</div></div>
-              <div class="metric"><div class="label">方案 A 漲多少就回本</div><div class="value" id="breakEvenEl">--</div></div>
-    <div style="margin-top:12px;">
-      <button type="button" id="copyResultBtn" style="width:100%;padding:9px 12px;border:1px solid #0284c7;border-radius:8px;background:#e0f2fe;color:#0369a1;font-weight:700;font-size:0.88rem;cursor:pointer;">📋 一鍵複製試算結果分享（貼到 Line 群 / Threads 討論）</button>
-    </div>
-
-            </div>
-          </div>
-        </section>
-
-    <section class="card">
-      <h2 style="font-size: 1.15rem; margin: 0 0 6px;">高利交割帳戶與小資存股開戶推薦</h2>
-      <p style="margin: 0 0 14px; color: var(--muted); font-size: 0.88rem;">零股或定期定額每次省下 19 元低收差額，一年下來就多賺好幾張手續費（含合作推廣連結）</p>
-      <div class="gear-grid" id="gearGrid"></div>
-    </section>
-
-    <article class="card seo-section">
-      <h2>2026 台股與 ETF 交易成本完整對照表</h2>
-      <p>傳統券商每筆交易手續費最低收 <strong>20 元</strong>。如果你每次買 3,000～10,000 元零股或定期定額，改用支援 <strong>2 折＋最低 1 元</strong> 的數位券商（如大戶投／豐存股），買賣一趟就能現省 36 元以上。</p>
-      <table>
-        <thead><tr><th>交易金額</th><th>傳統 6 折 (低收20) 買+賣</th><th>數位 2 折 (低收1) 買+賣</th><th>含 ETF 0.1% 證交稅省下</th></tr></thead>
-        <tbody>
-          <tr><td>NT$ 3,000</td><td>40 元 + 3 元稅</td><td>2 元 + 3 元稅</td><td><strong>現省 38 元</strong></td></tr>
-          <tr><td>NT$ 10,000</td><td>40 元 + 10 元稅</td><td>4 元 + 10 元稅</td><td><strong>現省 36 元</strong></td></tr>
-          <tr><td>NT$ 50,000</td><td>84 元 + 50 元稅</td><td>28 元 + 50 元稅</td><td><strong>現省 56 元</strong></td></tr>
-        </tbody>
-      </table>
-      <h3>常見問題 (FAQ)</h3>
-      <p><strong>Q1：2026 年買債券 ETF 要繳證交稅嗎？</strong><br>不用！財政部已將債券型 ETF 停徵證券交易稅優惠延長至 2026 年 12 月 31 日止。</p>
-      <p><strong>Q2：手續費小數點怎麼進位或捨去？</strong><br>台灣券商手續費通常採無條件捨去至整數元（未滿最低手續費則以低收 1 元或 20 元計）。</p>
-
-      <h3>台股「低收 20 元 vs 1 元」零股交易成本實算對照表</h3>
-      <p>很多小資族買進 1,000 元或 3,000 元零股時，以為券商有給 2 折（0.0285%）或 6 折優惠，實際卻被「最低手續費 20 元」拉高成 2% 交易成本！下表以「單筆買進金額」實算比較：</p>
-      <table style="width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:0.88rem;">
-        <thead>
-          <tr style="background:#f8fafc;border-bottom:2px solid #cbd5e1;">
-            <th style="padding:8px;text-align:left;">單筆買進金額</th>
-            <th style="padding:8px;text-align:right;">一般券商（低收 20 元）</th>
-            <th style="padding:8px;text-align:right;">2 折券商（零股低收 1 元）</th>
-            <th style="padding:8px;text-align:right;">單邊手續費差額</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr style="border-bottom:1px solid #e2e8f0;">
-            <td style="padding:8px;">1,000 元</td>
-            <td style="padding:8px;text-align:right;">20 元（實際費率 2.0%）</td>
-            <td style="padding:8px;text-align:right;">1 元（實際費率 0.1%）</td>
-            <td style="padding:8px;text-align:right;">省 19 元</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e2e8f0;">
-            <td style="padding:8px;">5,000 元</td>
-            <td style="padding:8px;text-align:right;">20 元（實際費率 0.4%）</td>
-            <td style="padding:8px;text-align:right;">1 元（實際費率 0.02%）</td>
-            <td style="padding:8px;text-align:right;">省 19 元</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e2e8f0;">
-            <td style="padding:8px;">50,000 元</td>
-            <td style="padding:8px;text-align:right;">42 元（以 6 折計）</td>
-            <td style="padding:8px;text-align:right;">14 元（2 折）</td>
-            <td style="padding:8px;text-align:right;">省 28 元</td>
-          </tr>
-        </tbody>
-      </table>
-      <p><strong>賣出回本門檻提醒：</strong>一般個股賣出須繳 0.3% 證交稅、ETF 賣出為 0.1%、現股當沖證交稅減半優惠 0.15% 已延長至 2027 年底；小額定期定額或零股族群務必先確認券商是否提供「零股低收 1 元」。</p>
-    
-      <p style="margin-top:14px;padding:10px 12px;background:#f0f9ff;border-left:4px solid #0284c7;border-radius:6px;">📖 <strong>延伸閱讀：</strong><a href="https://jimmycmhsieh0801-cloud.github.io/guide-stock-fee-20pct-etf-odd-lot-2026.html" style="color:#0369a1;font-weight:700;">2026 台股 2 折 vs 6 折零股低收 20 元陷阱實算與回本漲幅攻略 →</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/guide-day-trade-tax-015pct-2027-breakeven.html" style="color:#0369a1;font-weight:700;">台股當沖證交稅減半 0.15% 至 2027 底損平點實算 →</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/guide-etf-dividend-tax-85pct-vs-28pct-2026.html" style="color:#0369a1;font-weight:700;">ETF 股利 8.5% 抵減 vs 28% 分離課稅實算 →</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/guide-us-stock-overseas-income-100w-750w-tax-2026.html" style="color:#0369a1;font-weight:700;">美股／複委託海外所得 100 萬申報與 750 萬免稅門檻 →</a></p>
-    </article>
-
-    <footer>
-      <p>註：債券型 ETF 免徵證交稅優惠延長至 2026/12/31；各券商折扣與低收門檻以官網最新公告為準。 | <a href="https://jimmycmhsieh0801-cloud.github.io/">更多實用工具總目錄</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/privacy.html">隱私權政策</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/about.html">關於本站</a></p>
-      <div class="cross-nav" style="margin:12px auto;font-size:0.84rem;line-height:1.9;"><strong>🔥 熱門免費試算工具（共 21 站）：</strong><a href="https://jimmycmhsieh0801-cloud.github.io/tw-ecommerce-margin-calc/">蝦皮賣家毛利試算</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-nhi-supplement-calc/">二代健保2.11%</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-severance-calc/">資遣費與失業給付</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-bank-interest-calc/">2026高利活存</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-stock-fee-calc/">台股2折手續費</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-labor-pension-calc/">勞退自提6%</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-income-tax-calc/">2026所得稅</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-mortgage-calc/">房貸寬限期</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-power-calc/">台電電費</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/">🏠 全部 21 站總目錄</a></div>
-    </footer>
-  </div>
-
-  <script src="affiliate_config.js"></script>
-  <script src="app.js"></script>
-  <script>
+<link href="/assets/theme.v2.css" rel="stylesheet"/><meta content="https://jimmycmhsieh0801-cloud.github.io/assets/og/og-shopee.v1.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/></head>
+<body class="tw-ui-v2 tw-ui-calc"><!-- TW-NAV:START --><!-- TW-NAV:START --><nav aria-label="主導覽列" class="tw-ui-nav"><div class="tw-ui-nav-inner"><a class="tw-ui-brand" href="https://jimmycmhsieh0801-cloud.github.io/"><span class="tw-ui-brand-mark">TW</span>台灣實用計算機工具箱</a><div class="tw-ui-links"><a href="https://jimmycmhsieh0801-cloud.github.io/">全部工具</a><a href="https://jimmycmhsieh0801-cloud.github.io/tw-ecommerce-margin-calc/">蝦皮試算</a><a href="https://jimmycmhsieh0801-cloud.github.io/tw-mortgage-calc/">房貸試算</a><a href="https://jimmycmhsieh0801-cloud.github.io/tw-income-tax-calc/">所得稅</a><a href="https://jimmycmhsieh0801-cloud.github.io/tw-labor-pension-calc/">勞退自提</a><a href="https://jimmycmhsieh0801-cloud.github.io/#guideList">深度攻略</a></div></div></nav><!-- TW-NAV:END --><!-- TW-NAV:END -->
+<div class="container">
+<header>
+<div class="badge">依據 2026 台股證交稅率 (股票0.3% / ETF 0.1% / 債券ETF免稅)</div>
+<h1>2026 台股手續費折扣 × 定期定額複利試算</h1>
+<p>秒算買賣損益平衡點、比較「2折1元低收 vs 6折20元低收」一年省多少，以及長期存股複利</p>
+</header>
+<section class="card"><div class="tw-ui-calc-split"><div class="tw-ui-calc-inputs">
+<div class="grid-2">
+<div><label for="tradeAmt">單筆買進金額（元，例如零股 5,000 或整張 50,000）</label><input id="tradeAmt" min="100" step="1000" type="number" value="10000"/></div>
+<div><label for="secType">交易標的類型</label>
+<select id="secType">
+<option selected="" value="etf">一般台股 ETF（賣出證交稅 0.1%）</option>
+<option value="stock">一般上市櫃股票（賣出證交稅 0.3%）</option>
+<option value="bond_etf">債券型 ETF（2026年底前免證交稅 0%）</option>
+</select>
+</div>
+</div>
+<div class="grid-2" style="margin-top:12px;">
+<div><label for="discA">方案 A：低手續費券商（2折，最低 1 元）</label><input id="discA" max="10" min="0.1" step="0.1" type="number" value="2.0"/></div>
+<div><label for="discB">方案 B：一般傳統券商（6折，最低 20 元）</label><input id="discB" max="10" min="0.1" step="0.1" type="number" value="6.0"/></div>
+</div>
+</div><div class="tw-ui-calc-result"><div class="result-box">
+<div class="result-grid">
+<div class="metric"><div class="label">方案 A 買+賣總交易成本</div><div class="value good" id="costAEl">--</div></div>
+<div class="metric"><div class="label">方案 B 買+賣總交易成本</div><div class="value warn" id="costBEl">--</div></div>
+<div class="metric"><div class="label">小資單筆來回現省</div><div class="value highlight" id="saveEl">--</div></div>
+<div class="metric"><div class="label">方案 A 漲多少就回本</div><div class="value" id="breakEvenEl">--</div></div>
+<div style="margin-top:12px;">
+<button id="copyResultBtn" style="width:100%;padding:9px 12px;border:1px solid #0284c7;border-radius:8px;background:#e0f2fe;color:#0369a1;font-weight:700;font-size:0.88rem;cursor:pointer;" type="button">📋 一鍵複製試算結果分享（貼到 Line 群 / Threads 討論）</button>
+</div>
+</div>
+</div>
+</div></div></section>
+<section class="card">
+<h2 style="font-size: 1.15rem; margin: 0 0 6px;">高利交割帳戶與小資存股開戶推薦</h2>
+<p style="margin: 0 0 14px; color: var(--muted); font-size: 0.88rem;">零股或定期定額每次省下 19 元低收差額，一年下來就多賺好幾張手續費（含合作推廣連結）</p>
+<div class="gear-grid" id="gearGrid"></div>
+</section>
+<article class="card seo-section">
+<h2>2026 台股與 ETF 交易成本完整對照表</h2>
+<p>傳統券商每筆交易手續費最低收 <strong>20 元</strong>。如果你每次買 3,000～10,000 元零股或定期定額，改用支援 <strong>2 折＋最低 1 元</strong> 的數位券商（如大戶投／豐存股），買賣一趟就能現省 36 元以上。</p>
+<table>
+<thead><tr><th>交易金額</th><th>傳統 6 折 (低收20) 買+賣</th><th>數位 2 折 (低收1) 買+賣</th><th>含 ETF 0.1% 證交稅省下</th></tr></thead>
+<tbody>
+<tr><td>NT$ 3,000</td><td>40 元 + 3 元稅</td><td>2 元 + 3 元稅</td><td><strong>現省 38 元</strong></td></tr>
+<tr><td>NT$ 10,000</td><td>40 元 + 10 元稅</td><td>4 元 + 10 元稅</td><td><strong>現省 36 元</strong></td></tr>
+<tr><td>NT$ 50,000</td><td>84 元 + 50 元稅</td><td>28 元 + 50 元稅</td><td><strong>現省 56 元</strong></td></tr>
+</tbody>
+</table>
+<h3>常見問題 (FAQ)</h3>
+<p><strong>Q1：2026 年買債券 ETF 要繳證交稅嗎？</strong><br/>不用！財政部已將債券型 ETF 停徵證券交易稅優惠延長至 2026 年 12 月 31 日止。</p>
+<p><strong>Q2：手續費小數點怎麼進位或捨去？</strong><br/>台灣券商手續費通常採無條件捨去至整數元（未滿最低手續費則以低收 1 元或 20 元計）。</p>
+<h3>台股「低收 20 元 vs 1 元」零股交易成本實算對照表</h3>
+<p>很多小資族買進 1,000 元或 3,000 元零股時，以為券商有給 2 折（0.0285%）或 6 折優惠，實際卻被「最低手續費 20 元」拉高成 2% 交易成本！下表以「單筆買進金額」實算比較：</p>
+<table style="width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:0.88rem;">
+<thead>
+<tr style="background:#f8fafc;border-bottom:2px solid #cbd5e1;">
+<th style="padding:8px;text-align:left;">單筆買進金額</th>
+<th style="padding:8px;text-align:right;">一般券商（低收 20 元）</th>
+<th style="padding:8px;text-align:right;">2 折券商（零股低收 1 元）</th>
+<th style="padding:8px;text-align:right;">單邊手續費差額</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid #e2e8f0;">
+<td style="padding:8px;">1,000 元</td>
+<td style="padding:8px;text-align:right;">20 元（實際費率 2.0%）</td>
+<td style="padding:8px;text-align:right;">1 元（實際費率 0.1%）</td>
+<td style="padding:8px;text-align:right;">省 19 元</td>
+</tr>
+<tr style="border-bottom:1px solid #e2e8f0;">
+<td style="padding:8px;">5,000 元</td>
+<td style="padding:8px;text-align:right;">20 元（實際費率 0.4%）</td>
+<td style="padding:8px;text-align:right;">1 元（實際費率 0.02%）</td>
+<td style="padding:8px;text-align:right;">省 19 元</td>
+</tr>
+<tr style="border-bottom:1px solid #e2e8f0;">
+<td style="padding:8px;">50,000 元</td>
+<td style="padding:8px;text-align:right;">42 元（以 6 折計）</td>
+<td style="padding:8px;text-align:right;">14 元（2 折）</td>
+<td style="padding:8px;text-align:right;">省 28 元</td>
+</tr>
+</tbody>
+</table>
+<p><strong>賣出回本門檻提醒：</strong>一般個股賣出須繳 0.3% 證交稅、ETF 賣出為 0.1%、現股當沖證交稅減半優惠 0.15% 已延長至 2027 年底；小額定期定額或零股族群務必先確認券商是否提供「零股低收 1 元」。</p>
+<p style="margin-top:14px;padding:10px 12px;background:#f0f9ff;border-left:4px solid #0284c7;border-radius:6px;">📖 <strong>延伸閱讀：</strong><a href="https://jimmycmhsieh0801-cloud.github.io/guide-stock-fee-20pct-etf-odd-lot-2026.html" style="color:#0369a1;font-weight:700;">2026 台股 2 折 vs 6 折零股低收 20 元陷阱實算與回本漲幅攻略 →</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/guide-day-trade-tax-015pct-2027-breakeven.html" style="color:#0369a1;font-weight:700;">台股當沖證交稅減半 0.15% 至 2027 底損平點實算 →</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/guide-etf-dividend-tax-85pct-vs-28pct-2026.html" style="color:#0369a1;font-weight:700;">ETF 股利 8.5% 抵減 vs 28% 分離課稅實算 →</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/guide-us-stock-overseas-income-100w-750w-tax-2026.html" style="color:#0369a1;font-weight:700;">美股／複委託海外所得 100 萬申報與 750 萬免稅門檻 →</a></p>
+</article>
+<footer>
+<p>註：債券型 ETF 免徵證交稅優惠延長至 2026/12/31；各券商折扣與低收門檻以官網最新公告為準。 | <a href="https://jimmycmhsieh0801-cloud.github.io/">更多實用工具總目錄</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/privacy.html">隱私權政策</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/about.html">關於本站</a></p>
+<div class="cross-nav" style="margin:12px auto;font-size:0.84rem;line-height:1.9;"><strong>🔥 熱門免費試算工具（共 21 站）：</strong><a href="https://jimmycmhsieh0801-cloud.github.io/tw-ecommerce-margin-calc/">蝦皮賣家毛利試算</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-nhi-supplement-calc/">二代健保2.11%</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-severance-calc/">資遣費與失業給付</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-bank-interest-calc/">2026高利活存</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-stock-fee-calc/">台股2折手續費</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-labor-pension-calc/">勞退自提6%</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-income-tax-calc/">2026所得稅</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-mortgage-calc/">房貸寬限期</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/tw-power-calc/">台電電費</a> · <a href="https://jimmycmhsieh0801-cloud.github.io/">🏠 全部 21 站總目錄</a></div>
+</footer>
+</div>
+<script src="affiliate_config.js"></script>
+<script src="app.js"></script>
+<script>
     if (typeof AFFILIATE_GEARS !== "undefined") {
       const grid = document.getElementById("gearGrid");
       if (grid && !grid.innerHTML.trim()) {
